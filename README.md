@@ -1,2 +1,2 @@
 # Cursor-
-https://ashishcodewala.github.io/Cursor-/
+https://ashishkfrontend.github.io/Cursor-/
